@@ -1,0 +1,32 @@
+{
+  "chosen_variant": "calendar + all weather",
+  "features": [
+    "dow_mon",
+    "dow_tue",
+    "dow_wed",
+    "dow_thu",
+    "dow_fri",
+    "dow_sat",
+    "dow_sun",
+    "doy_sin",
+    "doy_cos",
+    "month_sin",
+    "month_cos",
+    "is_holiday",
+    "pre_holiday",
+    "days_to_bbq_holiday",
+    "mean_temp_nationwide",
+    "min_temp_nationwide",
+    "max_temp_nationwide",
+    "mean_precipitation_mm_nationwide",
+    "min_precipitation_mm_nationwide",
+    "max_precipitation_mm_nationwide",
+    "mean_sun_hours_nationwide",
+    "min_sun_hours_nationwide",
+    "max_sun_hours_nationwide",
+    "mean_temp_nationwide_roll7",
+    "mean_precipitation_mm_nationwide_roll7",
+    "mean_sun_hours_nationwide_roll7"
+  ],
+  "wilcoxon_p": 0.9851838647900858
+}
