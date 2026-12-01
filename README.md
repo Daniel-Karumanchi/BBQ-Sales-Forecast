@@ -15,7 +15,7 @@ We forecast how many bottles of BBQ sauce will be sold in the **next 30 days**, 
 | Error on the 30-day total | **24%** vs. 35% for the best baseline |
 | Does weather help? | **No.** With vs. without weather: 474 vs. 475 bottles/day, p = 0.99. Weather explains only about 6% of the model's decisions. |
 
-**In one sentence:** the calendar (season and weekday) and recent sales predict demand, and the weather does not.
+Our main finding is that the calendar (season and weekday) and recent sales predict demand, while the weather adds almost nothing.
 
 ## Files in this repository
 
@@ -26,7 +26,6 @@ We forecast how many bottles of BBQ sauce will be sold in the **next 30 days**, 
 | `BBQ_Forecast_Interactive.pptx` | Presentation slides (clickable menu) |
 | `bbq_sauce_sales.csv` | Daily bottles sold, 3 Jan 2021 – 29 Jul 2026 |
 | `climate_data_2026.csv` | Daily Germany-wide temperature, rain and sunshine (DWD) |
-| `bbq-sales-forecasting.zip` | Earlier script version of the project (Python scripts + Streamlit dashboard) |
 
 ## How we did it (7 steps)
 
